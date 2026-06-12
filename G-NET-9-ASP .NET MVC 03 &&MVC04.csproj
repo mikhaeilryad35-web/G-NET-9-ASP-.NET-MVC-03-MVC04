@@ -8,4 +8,13 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="GymManagementSystem\GymManagement.BLL\DTOs\" />
+    <Folder Include="GymManagementSystem\GymManagement.BLL\AutoMapper\" />
+    <Folder Include="GymManagementSystem\GymManagement.BLL\Services\" />
+    <Folder Include="GymManagementSystem\GymManagement.PL\wwwroot\" />
+    <Folder Include="GymManagementSystem\GymManagement.PL\ViewModels\" />
+    <Folder Include="GymManagementSystem\GymManagement.PL\Views\" />
+  </ItemGroup>
+
 </Project>
